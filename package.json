@@ -1,0 +1,35 @@
+{
+  "name": "empresa-gemini-mcp",
+  "version": "1.0.0",
+  "description": "Integración MCP con Gemini API para gestión de empleados",
+  "main": "mcp-server.js",
+  "type": "module",
+  "scripts": {
+    "mcp": "node mcp-server.js",
+    "chat": "node chat-simple.js",
+    "web": "node chat-web.js",
+    "start": "node chat-web.js",
+    "build": "echo 'No build step required'",
+    "dev": "node chat-web.js"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^1.2.22",
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "ai": "^4.0.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "mcp",
+    "gemini",
+    "ai",
+    "empleados",
+    "empresa",
+    "api"
+  ],
+  "author": "Tu Empresa",
+  "license": "MIT"
+}
